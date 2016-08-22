@@ -1,6 +1,6 @@
 To install Oracle Java you must accept the "Oracle Binary Code License
 Agreement for the Java SE Platform Products and JavaFX"; you can do this by
-specifying the following variable in the '.vagrantuser' file (either in
+specifying the following variable in the `.vagrantuser` file (either in
 the project root directory or your user home directory):
 
 ```yaml
